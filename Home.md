@@ -2,6 +2,9 @@
 
 Welcome to the official Swaggerific documentation. Swaggerific is a fast, user‑friendly JavaFX client for working with Swagger/OpenAPI specs and making API requests.
 
+<img width="804" height="595" alt="image" src="https://github.com/user-attachments/assets/98b4e38f-3123-4880-9301-43011b713aa8" />
+
+
 Quick links:
 - [Getting Started](Getting-Started)
 - [Working with Swagger/OpenAPI](Working-with-Swagger-OpenAPI)
